@@ -101,7 +101,7 @@ kbd{display:inline-block;font:900 .92em Nunito,sans-serif;background:var(--kagit
 @media (orientation:portrait){html{font-size:clamp(12.5px,3.55vw,22px)}
 .dokun #hud{left:0;right:0;top:env(safe-area-inset-top);bottom:env(safe-area-inset-bottom)}.dokun #sayac{top:.95rem;left:auto;right:1rem}.dokun #gorev{top:4rem;max-width:64vw}.dokun #ust{left:auto;right:1.1rem;top:3.7rem;transform:none;text-align:right;font-size:1.8rem;max-width:32vw}
 .dokun #mesaj{left:.8rem;right:.8rem;top:calc(env(safe-area-inset-top) + 10.6rem);width:auto}.dokun.cocuk #mesaj{top:calc(env(safe-area-inset-top) + 12.6rem)}
-.dokun #ipucu{bottom:19.6rem;max-width:90vw;width:max-content}.dokun #et{top:auto;bottom:14.6rem;left:auto;right:1.2rem}.dokun #cocuk{left:1rem;bottom:1.2rem;transform:none}.dokun #atla{right:1.2rem;bottom:auto;top:calc(1.2rem + env(safe-area-inset-top))}
+.dokun #ipucu{top:10.6rem;bottom:auto;max-width:92vw;width:max-content}.dokun.cocuk #ipucu{top:12.6rem}.dokun #hud:has(#ipucu:not(.gizli))~#mesaj{top:calc(env(safe-area-inset-top) + 15.4rem)}.dokun.cocuk #hud:has(#ipucu:not(.gizli))~#mesaj{top:calc(env(safe-area-inset-top) + 17.4rem)}.dokun #et{top:auto;bottom:14.6rem;left:auto;right:1.2rem}.dokun #cocuk{left:1rem;bottom:1.2rem;transform:none}.dokun #atla{right:1.2rem;bottom:auto;top:calc(1.2rem + env(safe-area-inset-top))}
 #mesaj{transition:top .3s}.dokun #hud.sus~#mesaj{top:calc(env(safe-area-inset-top) + 3.7rem)}.dokun #konus{width:94vw;bottom:calc(1.2rem + env(safe-area-inset-bottom))}#secim{flex-wrap:wrap}#anlat{width:90vw;font-size:1.3rem}#kart{width:90vw}#kart.odul{left:50%;top:30%}
 #tel{right:50%;transform:translate(50%,-50%)}#tel.gizli{transform:translate(50%,-46%)}.dokun #harita canvas,#harita canvas{width:calc(94vw - 2rem);height:auto}#harita .kap{max-width:calc(94vw - 2rem)}
 .dokun .pano{min-width:0;width:min(93vw,28rem)}.pano label{grid-template-columns:6rem 1fr;gap:.7rem}.uclu{gap:.25rem}.uclu button{padding:.4rem .1rem;font-size:.94rem}#a-not{margin-left:0}
@@ -109,6 +109,7 @@ kbd{display:inline-block;font:900 .92em Nunito,sans-serif;background:var(--kagit
 .logo,.dokun .logo{font-size:17.4vw;text-align:center}.alt,.dokun .alt{margin:.9rem 0 auto;font-size:1.5rem}#baslik .menu{align-items:center}#baslik .dug{text-align:center;min-width:17rem}
 .kaynak{left:0;right:0;text-align:center;bottom:calc(1.1rem + env(safe-area-inset-bottom))}#tamek{position:static;margin-top:1rem}
 #son .ic{padding:0 1.2rem}#son table{border-spacing:.8rem .2rem}#son .logo{font-size:15vw}}
+@media (orientation:portrait) and (max-height:760px){.dokun #hud:has(#ipucu:not(.gizli))~#mesaj .msj:not(:last-child){display:none}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 </style>
 <body>
